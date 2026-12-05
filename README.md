@@ -117,3 +117,11 @@ GitHub: [@prameesha069](https://github.com/prameesha069)
 ---
 
 *Academic project – Smart Laundry Facility Simulation System.*
+
+## Screenshots
+
+### Login Page
+![Smart Laundry Login](screenshots/Screenshot%202026-12-05%20at%206.50.36%E2%80%AFAM.png)
+
+### Main Dashboard
+![Smart Laundry Dashboard](screenshots/Screenshot%202026-12-05%20at%206.50.49%E2%80%AFAM.png)
